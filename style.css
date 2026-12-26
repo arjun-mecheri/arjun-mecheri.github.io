@@ -138,7 +138,7 @@ h1 { font-size: clamp(4.2rem, 8.6vw, 8.2rem); line-height: .88; color: #fff4dc; 
 .planets button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--dark); }
 .result b { color: var(--accent); }
 
-/* cartoon Arjun: files are in the pictures folder */
+/* cartoon Arjun: files are named cartoon-....svg */
 .toon { display: block; width: 250px; height: auto; border-radius: 28px; animation: tilt 3s ease-in-out infinite alternate; }
 @keyframes tilt { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
 .with-toon { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
